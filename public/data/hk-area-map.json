@@ -1,0 +1,1400 @@
+{
+  "metadata": {
+    "generatedAt": "2026-07-03T04:31:11.373Z",
+    "source": "香港地區表.pdf",
+    "description": "Hong Kong region, official district, and sub-district lookup table for POI / bus shelter normalization.",
+    "regions": [
+      "Hong Kong Island",
+      "Kowloon",
+      "New Territories"
+    ],
+    "notes": [
+      "Each entry represents one sub-district / locality and maps it to a Region and official District.",
+      "Aliases include English names, Chinese names, common spellings, and known existing-data spelling variants.",
+      "Entries marked with note may come from existing project data rather than the PDF list and should be reviewed if strict official reporting is required."
+    ]
+  },
+  "areas": [
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Kennedy Town",
+      "aliases": [
+        "Kennedy Town",
+        "Mt Davis & Kennedy Town",
+        "Mt Davis and Kennedy Town",
+        "Mount Davis and Kennedy Town",
+        "堅尼地城"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Shek Tong Tsui",
+      "aliases": [
+        "Shek Tong Tsui",
+        "石塘咀"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Sai Ying Pun",
+      "aliases": [
+        "Sai Ying Pun",
+        "西營盤"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Sheung Wan",
+      "aliases": [
+        "Sheung Wan",
+        "上環"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Central",
+      "aliases": [
+        "Central",
+        "中環"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Admiralty",
+      "aliases": [
+        "Admiralty",
+        "Amiralty",
+        "金鐘"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "Mid-Levels",
+      "aliases": [
+        "Mid-Levels",
+        "Mid-levels",
+        "Mid Levels",
+        "半山區",
+        "半山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Central and Western",
+      "subDistrict": "The Peak",
+      "aliases": [
+        "The Peak",
+        "Peak",
+        "山頂",
+        "太平山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Wan Chai",
+      "subDistrict": "Wan Chai",
+      "aliases": [
+        "Wan Chai",
+        "灣仔"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Wan Chai",
+      "subDistrict": "Causeway Bay",
+      "aliases": [
+        "Causeway Bay",
+        "銅鑼灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Wan Chai",
+      "subDistrict": "Happy Valley",
+      "aliases": [
+        "Happy Valley",
+        "跑馬地"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Wan Chai",
+      "subDistrict": "Tai Hang",
+      "aliases": [
+        "Tai Hang",
+        "大坑"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Wan Chai",
+      "subDistrict": "So Kon Po",
+      "aliases": [
+        "So Kon Po",
+        "掃桿埔"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Wan Chai",
+      "subDistrict": "Jardine's Lookout",
+      "aliases": [
+        "Jardine's Lookout",
+        "Jardines Lookout",
+        "渣甸山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Tin Hau",
+      "aliases": [
+        "Tin Hau",
+        "天后"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Braemar Hill",
+      "aliases": [
+        "Braemar Hill",
+        "寶馬山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "North Point",
+      "aliases": [
+        "North Point",
+        "北角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Quarry Bay",
+      "aliases": [
+        "Quarry Bay",
+        "鰂魚涌"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Tai Koo",
+      "aliases": [
+        "Tai Koo",
+        "Taikoo",
+        "Taikoo Shing",
+        "太古",
+        "太古城"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Eastern."
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Sai Wan Ho",
+      "aliases": [
+        "Sai Wan Ho",
+        "西灣河"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Shau Kei Wan",
+      "aliases": [
+        "Shau Kei Wan",
+        "筲箕灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Chai Wan",
+      "aliases": [
+        "Chai Wan",
+        "柴灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Eastern",
+      "subDistrict": "Siu Sai Wan",
+      "aliases": [
+        "Siu Sai Wan",
+        "小西灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Pok Fu Lam",
+      "aliases": [
+        "Pok Fu Lam",
+        "薄扶林"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Aberdeen",
+      "aliases": [
+        "Aberdeen",
+        "香港仔"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Ap Lei Chau",
+      "aliases": [
+        "Ap Lei Chau",
+        "鴨脷洲"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Wong Chuk Hang",
+      "aliases": [
+        "Wong Chuk Hang",
+        "黃竹坑"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Shouson Hill",
+      "aliases": [
+        "Shouson Hill",
+        "壽臣山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Repulse Bay",
+      "aliases": [
+        "Repulse Bay",
+        "淺水灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Deep Water Bay",
+      "aliases": [
+        "Deep Water Bay",
+        "深水灣"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Southern."
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Chung Hom Kok",
+      "aliases": [
+        "Chung Hom Kok",
+        "舂磡角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Stanley",
+      "aliases": [
+        "Stanley",
+        "赤柱"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Tai Tam",
+      "aliases": [
+        "Tai Tam",
+        "大潭"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Shek O",
+      "aliases": [
+        "Shek O",
+        "石澳"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Chi Fu",
+      "aliases": [
+        "Chi Fu",
+        "置富",
+        "置富花園"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Southern."
+    },
+    {
+      "region": "Hong Kong Island",
+      "district": "Southern",
+      "subDistrict": "Wah Fu",
+      "aliases": [
+        "Wah Fu",
+        "華富"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Southern."
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "Tsim Sha Tsui",
+      "aliases": [
+        "Tsim Sha Tsui",
+        "Tsimshatsui",
+        "尖沙咀"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "Yau Ma Tei",
+      "aliases": [
+        "Yau Ma Tei",
+        "油麻地"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "West Kowloon Reclamation",
+      "aliases": [
+        "West Kowloon Reclamation",
+        "West Kowloon",
+        "Wesk Kowloon",
+        "西九龍填海區",
+        "西九龍"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "King's Park",
+      "aliases": [
+        "King's Park",
+        "Kings Park",
+        "京士柏"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "Mong Kok",
+      "aliases": [
+        "Mong Kok",
+        "Mongkok",
+        "旺角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "Tai Kok Tsui",
+      "aliases": [
+        "Tai Kok Tsui",
+        "大角咀"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Yau Tsim Mong",
+      "subDistrict": "Jordan",
+      "aliases": [
+        "Jordan",
+        "佐敦"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Yau Tsim Mong."
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Mei Foo",
+      "aliases": [
+        "Mei Foo",
+        "美孚"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Lai Chi Kok",
+      "aliases": [
+        "Lai Chi Kok",
+        "荔枝角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Cheung Sha Wan",
+      "aliases": [
+        "Cheung Sha Wan",
+        "長沙灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Sham Shui Po",
+      "aliases": [
+        "Sham Shui Po",
+        "深水埗"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Shek Kip Mei",
+      "aliases": [
+        "Shek Kip Mei",
+        "石硤尾"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Yau Yat Tsuen",
+      "aliases": [
+        "Yau Yat Tsuen",
+        "又一村"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Tai Wo Ping",
+      "aliases": [
+        "Tai Wo Ping",
+        "大窩坪"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Sham Shui Po",
+      "subDistrict": "Stonecutters Island",
+      "aliases": [
+        "Stonecutters Island",
+        "昂船洲"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Hung Hom",
+      "aliases": [
+        "Hung Hom",
+        "紅磡"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "To Kwa Wan",
+      "aliases": [
+        "To Kwa Wan",
+        "土瓜灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Ma Tau Kok",
+      "aliases": [
+        "Ma Tau Kok",
+        "馬頭角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Ma Tau Wai",
+      "aliases": [
+        "Ma Tau Wai",
+        "馬頭圍"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Kai Tak",
+      "aliases": [
+        "Kai Tak",
+        "啟德"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Kowloon City",
+      "aliases": [
+        "Kowloon City",
+        "九龍城"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Ho Man Tin",
+      "aliases": [
+        "Ho Man Tin",
+        "何文田"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Kowloon Tong",
+      "aliases": [
+        "Kowloon Tong",
+        "九龍塘"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Beacon Hill",
+      "aliases": [
+        "Beacon Hill",
+        "筆架山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kowloon City",
+      "subDistrict": "Whampoa",
+      "aliases": [
+        "Whampoa",
+        "黃埔"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Kowloon City."
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "San Po Kong",
+      "aliases": [
+        "San Po Kong",
+        "新蒲崗"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Wong Tai Sin",
+      "aliases": [
+        "Wong Tai Sin",
+        "黃大仙"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Tung Tau",
+      "aliases": [
+        "Tung Tau",
+        "東頭"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Wang Tau Hom",
+      "aliases": [
+        "Wang Tau Hom",
+        "橫頭磡"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Lok Fu",
+      "aliases": [
+        "Lok Fu",
+        "樂富"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Diamond Hill",
+      "aliases": [
+        "Diamond Hill",
+        "鑽石山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Tsz Wan Shan",
+      "aliases": [
+        "Tsz Wan Shan",
+        "慈雲山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Wong Tai Sin",
+      "subDistrict": "Ngau Chi Wan",
+      "aliases": [
+        "Ngau Chi Wan",
+        "牛池灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Ping Shek",
+      "aliases": [
+        "Ping Shek",
+        "坪石"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Kowloon Bay",
+      "aliases": [
+        "Kowloon Bay",
+        "九龍灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Ngau Tau Kok",
+      "aliases": [
+        "Ngau Tau Kok",
+        "牛頭角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Jordan Valley",
+      "aliases": [
+        "Jordan Valley",
+        "佐敦谷"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Kwun Tong",
+      "aliases": [
+        "Kwun Tong",
+        "觀塘"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Sau Mau Ping",
+      "aliases": [
+        "Sau Mau Ping",
+        "秀茂坪"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Lam Tin",
+      "aliases": [
+        "Lam Tin",
+        "藍田"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Yau Tong",
+      "aliases": [
+        "Yau Tong",
+        "油塘"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "Kowloon",
+      "district": "Kwun Tong",
+      "subDistrict": "Lei Yue Mun",
+      "aliases": [
+        "Lei Yue Mun",
+        "鯉魚門"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Kwai Tsing",
+      "subDistrict": "Kwai Chung",
+      "aliases": [
+        "Kwai Chung",
+        "葵涌"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Kwai Tsing",
+      "subDistrict": "Kwai Fong",
+      "aliases": [
+        "Kwai Fong",
+        "葵芳"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias under Kwai Tsing."
+    },
+    {
+      "region": "New Territories",
+      "district": "Kwai Tsing",
+      "subDistrict": "Tsing Yi",
+      "aliases": [
+        "Tsing Yi",
+        "青衣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Tsuen Wan",
+      "aliases": [
+        "Tsuen Wan",
+        "荃灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Lei Muk Shue",
+      "aliases": [
+        "Lei Muk Shue",
+        "梨木樹"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Ting Kau",
+      "aliases": [
+        "Ting Kau",
+        "汀九"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Sham Tseng",
+      "aliases": [
+        "Sham Tseng",
+        "深井"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Tsing Lung Tau",
+      "aliases": [
+        "Tsing Lung Tau",
+        "青龍頭"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Ma Wan",
+      "aliases": [
+        "Ma Wan",
+        "馬灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tsuen Wan",
+      "subDistrict": "Sunny Bay",
+      "aliases": [
+        "Sunny Bay",
+        "欣澳"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tuen Mun",
+      "subDistrict": "Tai Lam Chung",
+      "aliases": [
+        "Tai Lam Chung",
+        "大欖涌"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tuen Mun",
+      "subDistrict": "So Kwun Wat",
+      "aliases": [
+        "So Kwun Wat",
+        "掃管笏"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tuen Mun",
+      "subDistrict": "Tuen Mun",
+      "aliases": [
+        "Tuen Mun",
+        "屯門"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tuen Mun",
+      "subDistrict": "Lam Tei",
+      "aliases": [
+        "Lam Tei",
+        "藍地"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Hung Shui Kiu",
+      "aliases": [
+        "Hung Shui Kiu",
+        "洪水橋"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Ha Tsuen",
+      "aliases": [
+        "Ha Tsuen",
+        "廈村"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Lau Fau Shan",
+      "aliases": [
+        "Lau Fau Shan",
+        "流浮山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Tin Shui Wai",
+      "aliases": [
+        "Tin Shui Wai",
+        "天水圍"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Yuen Long",
+      "aliases": [
+        "Yuen Long",
+        "元朗"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "San Tin",
+      "aliases": [
+        "San Tin",
+        "新田"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Lok Ma Chau",
+      "aliases": [
+        "Lok Ma Chau",
+        "落馬洲"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Kam Tin",
+      "aliases": [
+        "Kam Tin",
+        "錦田"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Shek Kong",
+      "aliases": [
+        "Shek Kong",
+        "石崗"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Yuen Long",
+      "subDistrict": "Pat Heung",
+      "aliases": [
+        "Pat Heung",
+        "八鄉"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Fanling",
+      "aliases": [
+        "Fanling",
+        "粉嶺"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Luen Wo Hui",
+      "aliases": [
+        "Luen Wo Hui",
+        "聯和墟"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Sheung Shui",
+      "aliases": [
+        "Sheung Shui",
+        "上水"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Shek Wu Hui",
+      "aliases": [
+        "Shek Wu Hui",
+        "石湖墟"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Sha Tau Kok",
+      "aliases": [
+        "Sha Tau Kok",
+        "沙頭角"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Luk Keng",
+      "aliases": [
+        "Luk Keng",
+        "鹿頸"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "North",
+      "subDistrict": "Wu Kau Tang",
+      "aliases": [
+        "Wu Kau Tang",
+        "烏蛟騰"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Tai Po Market",
+      "aliases": [
+        "Tai Po Market",
+        "大埔墟"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Tai Po",
+      "aliases": [
+        "Tai Po",
+        "大埔"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Tai Po Kau",
+      "aliases": [
+        "Tai Po Kau",
+        "大埔滘"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Tai Mei Tuk",
+      "aliases": [
+        "Tai Mei Tuk",
+        "大尾篤"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Shuen Wan",
+      "aliases": [
+        "Shuen Wan",
+        "船灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Cheung Muk Tau",
+      "aliases": [
+        "Cheung Muk Tau",
+        "樟木頭"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Kei Ling Ha",
+      "aliases": [
+        "Kei Ling Ha",
+        "企嶺下"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sha Tin",
+      "subDistrict": "Tai Wai",
+      "aliases": [
+        "Tai Wai",
+        "大圍"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sha Tin",
+      "subDistrict": "Sha Tin",
+      "aliases": [
+        "Sha Tin",
+        "Shatin",
+        "沙田"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sha Tin",
+      "subDistrict": "Fo Tan",
+      "aliases": [
+        "Fo Tan",
+        "火炭"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sha Tin",
+      "subDistrict": "Ma Liu Shui",
+      "aliases": [
+        "Ma Liu Shui",
+        "馬料水"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sha Tin",
+      "subDistrict": "Wu Kai Sha",
+      "aliases": [
+        "Wu Kai Sha",
+        "烏溪沙"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sha Tin",
+      "subDistrict": "Ma On Shan",
+      "aliases": [
+        "Ma On Shan",
+        "馬鞍山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Tai Po",
+      "subDistrict": "Sai Sha",
+      "aliases": [
+        "Sai Sha",
+        "西沙"
+      ],
+      "source": "Project data extension",
+      "note": "Added as existing-data alias; confirm official district if used in reporting."
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Clear Water Bay",
+      "aliases": [
+        "Clear Water Bay",
+        "清水灣"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Sai Kung",
+      "aliases": [
+        "Sai Kung",
+        "西貢"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Tai Mong Tsai",
+      "aliases": [
+        "Tai Mong Tsai",
+        "大網仔"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Tseung Kwan O",
+      "aliases": [
+        "Tseung Kwan O",
+        "將軍澳"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Hang Hau",
+      "aliases": [
+        "Hang Hau",
+        "坑口"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Tiu Keng Leng",
+      "aliases": [
+        "Tiu Keng Leng",
+        "調景嶺"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Sai Kung",
+      "subDistrict": "Ma Yau Tong",
+      "aliases": [
+        "Ma Yau Tong",
+        "馬游塘"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Islands",
+      "subDistrict": "Cheung Chau",
+      "aliases": [
+        "Cheung Chau",
+        "長洲"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Islands",
+      "subDistrict": "Peng Chau",
+      "aliases": [
+        "Peng Chau",
+        "坪洲"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Islands",
+      "subDistrict": "Lantau Island",
+      "aliases": [
+        "Lantau Island",
+        "Lantau",
+        "大嶼山"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Islands",
+      "subDistrict": "Tung Chung",
+      "aliases": [
+        "Tung Chung",
+        "東涌"
+      ],
+      "source": "香港地區表.pdf"
+    },
+    {
+      "region": "New Territories",
+      "district": "Islands",
+      "subDistrict": "Lamma Island",
+      "aliases": [
+        "Lamma Island",
+        "Lamma",
+        "南丫島"
+      ],
+      "source": "香港地區表.pdf"
+    }
+  ]
+}
